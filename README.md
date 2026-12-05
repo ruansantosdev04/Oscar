@@ -1,12 +1,8 @@
-<img width="3600" height="1692" alt="capa (3)" src="https://github.com/user-attachments/assets/f23fc168-af71-4bbb-9ae4-2758d90e872a" />
-<img width="3200" height="1796" alt="oscar-em-numeros" src="https://github.com/user-attachments/assets/729a6482-518a-40d9-ad22-a59bfa74dcd3" />
-
-```markdown
 # Oscar — Exercícios de MongoDB
 
 Resolução de 84 exercícios de MongoDB sobre a base histórica do Oscar: mais de 11 mil indicações, de 1928 a 2026, guardadas na coleção `registros`. Cada exercício traz o comando usado no `mongosh` e a resposta encontrada.
 
-![Capa](./docs/capa.png)
+![Capa](https://github.com/user-attachments/assets/f23fc168-af71-4bbb-9ae4-2758d90e872a)
 
 ## 🎬 A base
 
@@ -37,42 +33,13 @@ Cada documento é uma indicação:
 | 13 | Regex, empates e sorteio | `distinct` com regex, `$sample`, `$split` |
 | 14 | Relatório final | `$facet` com 8 métricas numa única consulta |
 
-![O Oscar em números](./docs/oscar-em-numeros.png)
+![O Oscar em números](https://github.com/user-attachments/assets/729a6482-518a-40d9-ad22-a59bfa74dcd3)
 
 ## ▶️ Como usar
 
 Com a base importada na coleção `registros`, abra o `mongosh` e rode os comandos do arquivo `Exercicíos Oscar.txt`. Os exercícios do bloco 7 trabalham numa cópia (`registros_v7`, criada com `$out`), então a base original não é alterada.
-```
 
----
-
-**Oscar — Análise de dados com MongoDB**
-
-Resolvi 84 exercícios de MongoDB sobre a base completa de indicações ao Oscar (11.134 registros, de 1928 a 2026). O trabalho vai de consultas simples, como quantas vezes um artista foi indicado, até análises com o Aggregation Pipeline: indicações por década, filmes com mais estatuetas, competitividade de cada categoria, empates históricos e um relatório final com `$facet` que reúne oito métricas numa consulta só. Também fiz limpeza de dados numa cópia da coleção: corrigi um campo com nome errado (`"ven cedor"`), removi espaços duplicados dos títulos e apaguei registros sem filme.
-
-**Stack:** MongoDB · mongosh · Aggregation Pipeline · Regex
-
----
-
-Já pensou em descobrir qual filme ganhou mais Oscars usando só consultas no banco de dados? 🎬🏆
-
-Resolvi 84 exercícios de MongoDB em cima da base histórica do Oscar, com mais de 11 mil indicações de 1928 a 2026. Alguns resultados:
-
-🏆 Ben-Hur, Titanic e O Senhor dos Anéis: O Retorno do Rei empatam com 11 Oscars
-⭐ Meryl Streep é a pessoa mais indicada nas categorias de atuação e direção, com 21 indicações
-📈 Os anos 1940 foram a década com mais indicações (1.501)
-
-No caminho, pratiquei Aggregation Pipeline, regex, limpeza de dados e até um relatório completo com $facet numa única consulta.
-
-Código no GitHub: github.com/ruansantosdev04/Oscar
-
-#MongoDB #NoSQL #BancoDeDados #DataAnalysis #Oscar
-
----
-
-84 exercícios de MongoDB sobre a base histórica do Oscar (1928–2026): consultas, Aggregation Pipeline, limpeza de dados e relatórios com $facet.
-
----
+## 💬 Sobre o projeto
 
 Esse foi um dos exercícios de MongoDB mais divertidos que fiz, porque a base era a história inteira do Oscar. São mais de 11 mil indicações, desde a primeira cerimônia, em 1928, até a de 2026, e cada documento diz o ano, a categoria, quem foi indicado, por qual filme e se ganhou ou não.
 
